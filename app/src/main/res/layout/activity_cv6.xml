@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".cv6">
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:textSize="60sp"
+        android:layout_margin="30dp"
+        android:gravity="center"
+        android:text="Cyber Security" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="The roadmap to a career in Cyber Security in 2026 is rigorous, requiring a deep understanding of how digital systems interact and how they can be compromised. This field has evolved from simple firewall management to a complex discipline involving AI-driven threats and Zero Trust architectures. The journey is generally divided into foundational knowledge, defensive operations, and offensive techniques.
+
+Phase 1: Networking and System Administration You cannot secure what you do not understand. Therefore, the journey begins with computer networking. You must master the OSI model, understanding exactly what happens to data at every layer, from the physical cables to the application interface. Key protocols like TCP/IP, DNS, HTTP, and DHCP must be understood in depth, as these are the highways data travels on. Parallel to networking, you need proficiency in operating systems, particularly Linux and Windows. Learning the command line interface (CLI) is essential, as most security tools are command-line based. You should be comfortable managing permissions, user accounts, and background processes in a Linux environment.
++1
+
+Phase 2: Security Fundamentals and Coding Once the infrastructure is understood, you move to core security concepts. This includes the CIA Triad (Confidentiality, Integrity, Availability), risk management, and cryptography. You need to understand how encryption works to protect data at rest and in transit, including the emerging field of post-quantum cryptography. At this stage, learning a scripting language like Python or Bash is crucial. You will not necessarily be building commercial applications, but you will need to write scripts to automate tasks, parse huge log files, or create custom tools to test specific vulnerabilities.
++2
+
+Phase 3: Defensive Security (Blue Team) This phase focuses on protecting organizations. You will learn to configure firewalls and Intrusion Detection Systems (IDS). You will study Security Information and Event Management (SIEM) tools like Splunk, which aggregate logs to help analysts spot suspicious behavior. Incident Response is a major part of this stage; learning the procedures for containing a data breach, analyzing the root cause, and recovering systems is vital. You will also cover digital forensics, the process of collecting evidence from compromised devices without altering the data, which is essential for legal proceedings.
++1
+
+Phase 4: Offensive Security (Red Team) This is the practice of ethical hacking. You will learn the methodology of an attack: reconnaissance, scanning, exploitation, and maintaining access. You will use tools like Metasploit, Nmap, and Burp Suite to test networks and web applications for vulnerabilities. Understanding the OWASP Top 10—the ten most critical web application security risks, such as SQL injection and Cross-Site Scripting—is standard. This phase teaches you to think like an attacker so you can better defend against them.
+
+Phase 5: Cloud and Advanced Specialization As businesses move to the cloud, security professionals must follow. You will need to learn the specific security models of platforms like AWS and Azure. Advanced specializations might include malware analysis, where you reverse-engineer malicious software to understand how it works, or identity and access management (IAM) architecture. The field requires continuous learning, often validated through certifications like CompTIA Security+, CISSP, or OSCP."/>
+    </ScrollView>
+
+
+</LinearLayout>

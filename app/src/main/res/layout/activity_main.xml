@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_margin="80dp"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:text="Welcome To Aman Pannu Hub" />
+
+    <Button
+        android:id="@+id/button"
+        android:background="@drawable/btn_bg_style"
+        android:shadowColor="@color/purple_500"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:textSize="14sp"
+        android:layout_marginLeft="19dp"
+        android:layout_marginRight="19dp"
+        android:layout_marginTop="50dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:text="click Here" />
+
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".cv5">
+
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:textSize="60sp"
+        android:layout_margin="30dp"
+        android:gravity="center"
+        android:text="Data Analytic" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data Analytics is the process of inspecting, cleansing, transforming, and modeling data to discover useful information and support decision-making. The roadmap is a progression from manual analysis to automated, code-driven insights.
+
+Phase 1: Spreadsheet Proficiency The journey usually starts with Excel or Google Sheets. While often underestimated, spreadsheets are powerful tools for rapid analysis. You must master advanced functions (VLOOKUP, INDEX/MATCH), pivot tables for summarizing data, and basic data visualization capabilities. This phase teaches you the fundamental logic of data organization and the importance of clean data entry.
+
+Phase 2: Database Querying with SQL Data in the real world lives in databases. Structured Query Language (SQL) is the most critical skill for a data analyst. You must learn to write queries to extract specific subsets of data. The roadmap covers selecting data, filtering with WHERE clauses, aggregating data with GROUP BY, and joining multiple tables together. Advanced SQL topics include window functions and subqueries, which allow for complex calculations directly within the database.
+
+Phase 3: Business Intelligence (BI) Tools Once data is extracted, it needs to be visualized. You will learn tools like Tableau, Microsoft Power BI, or Looker. These platforms allow you to connect to live data sources and build interactive dashboards. You will learn design principles for data visualization—choosing the right chart for the right data and arranging them to tell a coherent story. This phase emphasizes the ability to communicate findings to non-technical stakeholders.
+
+Phase 4: Programming for Analytics To handle larger datasets and perform more complex statistical analysis, you move to programming languages like Python or R. Python is generally preferred for its versatility. You will learn the Pandas library for advanced data manipulation that goes beyond what SQL can do. This includes cleaning messy text data, handling time-series data, and performing statistical tests (hypothesis testing, A/B testing) to validate your insights.
+
+Phase 5: Big Data and Data Engineering Basics The final phase introduces dealing with data at scale. You will learn about the ' Big Data ' ecosystem, including tools like Apache Spark for processing massive datasets that do not fit in memory. You will also gain a basic understanding of data warehousing and ETL (Extract, Transform, Load) pipelines. This knowledge helps you understand how data flows from source to dashboard and allows you to work more effectively with data engineers."/>
+
+    </ScrollView>
+
+</LinearLayout>

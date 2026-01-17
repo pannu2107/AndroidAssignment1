@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".cv3">
+
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:textSize="60sp"
+        android:layout_margin="30dp"
+        android:gravity="center"
+        android:text="Machine       Learning" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Machine Learning (ML) is the scientific study of algorithms and statistical models that computer systems use to perform a specific task without using explicit instructions. The roadmap focuses heavily on mathematics and data processing before moving to complex modeling.
+
+Phase 1: Mathematical Foundations Machine learning is essentially applied mathematics. Before writing code, you need a solid grasp of Linear Algebra (vectors, matrices, operations), Calculus (derivatives, gradients), and Probability/Statistics (distributions, hypothesis testing). These concepts are the bedrock of how algorithms optimize themselves and learn from data.
+
+Phase 2: Programming and Data Manipulation Python is the undisputed language of ML. You must master Python and its data science stack. This includes NumPy for numerical computation and Pandas for data manipulation and analysis. You will learn to clean messy datasets, handle missing values, and perform Exploratory Data Analysis (EDA) to understand the underlying patterns in your data before modeling.
+
+Phase 3: Classical Machine Learning Algorithms Here you start building models. You will learn supervised learning algorithms for regression (predicting numbers) and classification (predicting labels), such as Linear Regression, Decision Trees, Support Vector Machines (SVM), and Random Forests. You will also cover unsupervised learning techniques like K-Means clustering and Principal Component Analysis (PCA) for dimensionality reduction. The key library here is Scikit-learn. You will learn to evaluate your models using metrics like accuracy, precision, recall, and F1-score, and how to prevent overfitting using techniques like cross-validation.
+
+Phase 4: Deep Learning and Neural Networks This phase introduces the powerful algorithms inspired by the human brain. You will learn the architecture of artificial neural networks, including activation functions, backpropagation, and loss functions. You will master frameworks like TensorFlow or PyTorch. The curriculum expands to specialized architectures: Convolutional Neural Networks (CNNs) for image processing and Recurrent Neural Networks (RNNs) or Transformers for sequential data like text and time series.
+
+Phase 5: MLOps and Deployment A model is only useful if it is in production. MLOps (Machine Learning Operations) is the practice of deploying and maintaining ML models. You will learn to containerize your models using Docker, serve them via APIs using Flask or FastAPI, and monitor their performance in the real world to detect . This ensures your models remain accurate over time and provide real business value."/>
+    </ScrollView>
+
+</LinearLayout>

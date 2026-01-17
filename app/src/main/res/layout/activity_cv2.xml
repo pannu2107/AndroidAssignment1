@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".cv2">
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:textSize="60sp"
+        android:layout_margin="30dp"
+        android:gravity="center"
+        android:text="Web        Devlopment" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The roadmap to becoming a proficient web developer in 2026 involves a structured progression through three distinct phases: frontend, backend, and full-stack integration. This journey begins with the fundamental building blocks of the web.
+
+Phase 1: The Frontend Foundation Every web developer must start with the trio of HTML, CSS, and JavaScript. HTML provides the semantic structure of a page, ensuring accessibility and proper document flow. CSS is responsible for the visual presentation. You must master modern layout techniques, specifically Flexbox and CSS Grid, and understand how to build responsive designs that adapt to any screen size. JavaScript is the programming language that powers interactivity. A deep understanding of the Document Object Model (DOM), event handling, and modern ES6+ syntax is non-negotiable.
+
+Once the basics are mastered, the focus shifts to modern frontend frameworks. React remains the industry standard, but understanding the core concepts of component-based architecture is more important than the specific tool. You will need to learn how to manage state—data that changes over time—using libraries like Redux or the Context API. This phase also includes learning build tools like Vite or Webpack, which bundle your code for production, and package managers like npm or yarn to manage dependencies.
+
+Phase 2: Backend and Server-Side Logic After conquering the browser, the roadmap moves to the server. Backend development is about managing data, security, and business logic. You should start by choosing a server-side language. Node.js is a popular choice as it allows you to use JavaScript on the backend, but Python (Django/FastAPI) and Go are also highly relevant. You will learn to build Application Programming Interfaces (APIs), typically following RESTful principles, which serve as the communication bridge between the client and the server.
+
+Database management is the next critical skill. You must understand the difference between relational databases like PostgreSQL, which use Structured Query Language (SQL) for rigid, structured data, and NoSQL databases like MongoDB, which offer flexibility for unstructured data. You will learn to write complex queries to insert, update, delete, and retrieve data efficiently. Authentication is also a key component here; you must learn how to securely log users in using standards like JSON Web Tokens (JWT) or OAuth.
+
+Phase 3: DevOps and Full-Stack Mastery The final phase bridges the gap between development and operations. You will learn about deployment and cloud infrastructure. This involves using platforms like AWS, Vercel, or Docker to host your applications. You will explore CI/CD pipelines (Continuous Integration and Continuous Deployment), which automate the testing and release of your code. A full-stack developer understands how to optimize an application for performance, caching data to reduce server load, and ensuring the site ranks well on search engines (SEO). This holistic view allows you to architect complete web solutions from a blank canvas to a live production environment." />
+    </ScrollView>
+
+</LinearLayout>

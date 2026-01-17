@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".cv4">
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:textSize="60sp"
+        android:layout_margin="30dp"
+        android:gravity="center"
+        android:text="Artificial Intelligence" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Phase 1 covers the prerequisites. Before you learn AI you need to speak the language of data. You must be very comfortable with Python programming as it is the main language for AI. You also need to understand three mathematical concepts. First is Linear Algebra for understanding vectors and matrices. Second is Calculus for understanding how models improve themselves. Third is Statistics for predicting probability.
+
+Phase 2 focuses on Core Machine Learning. AI is built on top of Machine Learning so you cannot skip this. You need to learn Supervised Learning which involves teaching the computer using labeled data. You also need to learn Unsupervised Learning which involves giving the computer raw data and letting it find patterns. You should learn libraries like Pandas to handle data and Scikit-Learn to build basic models like Linear Regression.
+
+Phase 3 is about Deep Learning and Neural Networks. This is where modern AI begins. You will create systems that mimic the human brain. You must learn how layers of artificial neurons work together. You need to choose one major framework like PyTorch or TensorFlow. PyTorch is currently more popular for research. This phase also covers Computer Vision which teaches computers to see images.
+
+Phase 4 covers Natural Language Processing or NLP. This allows computers to understand and generate human language. You start with text processing to clean data. Then you move to modern architectures called Transformers. You must understand how the Attention Mechanism works because this is the technology behind ChatGPT.
+
+Phase 5 is the modern era of Generative AI and Large Language Models. This is the cutting edge in 2026. You will learn to work with models like GPT and Llama. You need to learn Prompt Engineering to guide the AI. You will also learn Fine-Tuning to train a model on specific data and RAG which connects an AI to your private documents.
+
+Phase 6 is Deployment. An AI model is useless if it stays on your laptop. You need to learn API creation using tools like FastAPI. You should learn to put your model on the cloud using AWS or Google Cloud so it runs all the time. Finally you must understand Ethics to ensure your AI treats all users fairly."
+            />
+    </ScrollView>
+
+
+</LinearLayout>

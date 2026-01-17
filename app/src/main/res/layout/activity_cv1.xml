@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".cv1">
+
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:textSize="60sp"
+        android:layout_margin="30dp"
+        android:gravity="center"
+        android:text="Android        Devlopment" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Android Development Roadmap and Core Concepts
+Android development in 2026 focuses on building high-performance, accessible, and AI-enhanced applications. Whether you are building a native app or a hybrid project using a WebView, understanding the core pillars of the ecosystem is essential for success.
+
+Foundations of Modern Android
+The primary language for Android development is Kotlin. It is a concise, safe, and expressive language that has completely superseded Java for new projects. Developers must master Kotlin fundamentals, including null safety, extension functions, and modern concurrency using Coroutines. Coroutines allow you to handle heavy tasks like network calls or database operations without freezing the user interface.
+
+The UI Layer with Jetpack Compose
+Jetpack Compose is the modern toolkit for building native user interfaces. It uses a declarative approach, meaning you describe what the UI should look like based on the current data state, and the framework automatically updates the screen when the data changes. This replaces the older XML-based layout system. Key concepts include Composable functions, state hoisting, and Material Design 3 implementation for consistent themes and styling.
+
+Data Management and Networking
+Most applications require data from an external source or a local cache. Networking is typically handled by libraries like Retrofit or Ktor, which allow the app to communicate with RESTful APIs. Data returned from these services, usually in JSON format, is parsed into Kotlin objects. For local storage, the Room Persistence Library is used to create a local database, ensuring the app works offline. For simple user preferences, Jetpack DataStore is the standard choice.
+
+Architecture Patterns
+To keep a project maintainable and scalable, developers use specific architectural patterns. The most common is MVVM, which stands for Model-View-ViewModel. This pattern separates the data logic from the UI logic, making the code easier to test and debug. Dependency Injection, often implemented through a library called Hilt, is used to manage how different parts of the app are connected and provided with the resources they need.
+
+WebView Integration and Optimization
+For projects that load web content into an Android shell, the WebView component is the central tool. To provide a high-quality experience, developers must handle the back-button navigation within the WebView, manage permissions for features like the camera or location, and implement progress indicators to show the user that content is loading. Bridging the web content with native features can be done through JavaScript Interfaces, allowing a website to trigger native Android functionality.
+
+Performance and Distribution
+Final steps in development involve optimizing the app for different screen sizes, such as tablets and foldable devices. Performance profiling ensures the app uses memory efficiently and starts up quickly. Once the app is polished, it is bundled into an Android App Bundle for distribution on the Google Play Store, which optimizes the download size for every specific device that installs it."/>
+    </ScrollView>
+</LinearLayout>
